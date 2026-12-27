@@ -1,13 +1,13 @@
 {
- "update": 4,
+ "update": 6,
  "base": 1,
- "size": 103527088,
- "sha256": "73388ac8cc2c8c63addaa0a48bf4e20de4465bd7f324ada0637eddd2d66b1e32",
- "url": "content-4.pck",
- "title": "The Major Expansion",
+ "size": 96517650,
+ "sha256": "389852d1977c0a8876e282eb964c3f49b27043cc9d6606009e83f058c23ae969",
+ "url": "content-6.pck",
+ "title": "Four in the Car",
  "notes": [
-  "An airport, trains and a metro to ride, mountain roads, and new districts",
-  "A second story chapter, side jobs, street events, gangs and ranks",
-  "New houses, murals, clothes and shop interiors, real swimming, and many fixes"
+  "Loading films, a new menu, and checkpoints in every longer mission: fail, and go on from there",
+  "Shoot-outs on wheels with a crew of four, real town houses, mirrored glass, higher mountains, potholes and ruts in the sand",
+  "Smoother streets, stronger bodies, lamps on every road, separate volume for every kind of sound, and your car keeps its dents"
  ]
 }
