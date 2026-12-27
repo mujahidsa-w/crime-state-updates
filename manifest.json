@@ -1,12 +1,16 @@
 {
- "update": 1,
+ "update": 2,
  "base": 1,
- "size": 14736,
- "sha256": "6b41a48eed904eb9ff292128bf7e395aa5670350c2f3d87a20a94e41ee465750",
- "url": "content-1.pck",
- "title": "FIRST UPDATE",
+ "size": 71363536,
+ "sha256": "d694d6a381245dc7f7f1580c644bae34d326d21de3f923e26c37f084d733a5c5",
+ "url": "content-2.pck",
+ "title": "REAL CARS, REAL STREETS",
  "notes": [
-  "The driver leans and reaches the door properly in wide cars",
-  "Cars stand still when you get out"
+  "13 new realistic cars, slower and heavier to drive",
+  "Witnesses phone the police: stop them before they finish the call",
+  "31 new people on the streets",
+  "Crashes happen where cars really touch; police no longer push you faster",
+  "Walk with the stick, run with one button, footsteps that follow your feet",
+  "Real police siren, better benches, GPS route on the map"
  ]
 }
