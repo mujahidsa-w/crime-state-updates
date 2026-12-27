@@ -1,0 +1,12 @@
+{
+ "update": 1,
+ "base": 1,
+ "size": 14736,
+ "sha256": "6b41a48eed904eb9ff292128bf7e395aa5670350c2f3d87a20a94e41ee465750",
+ "url": "content-1.pck",
+ "title": "FIRST UPDATE",
+ "notes": [
+  "The driver leans and reaches the door properly in wide cars",
+  "Cars stand still when you get out"
+ ]
+}
