@@ -1,13 +1,12 @@
 {
- "update": 7,
+ "update": 9,
  "base": 2,
- "size": 80361906,
- "sha256": "85790cbd67dbf198ef039a71b894c8c2714cce2be08621aa445e0b0b3409fefd",
- "url": "content-7.pck",
- "title": "Four in the Car",
+ "size": 897522,
+ "sha256": "bfd10dbd0146e2c6de3a2fe77fc3aafb711ac6712654720692e2bdb11cb15756",
+ "url": "content-9.pck",
+ "title": "Smooth Streets",
  "notes": [
-  "Loading films, a new menu, and checkpoints in every longer mission: fail, and go on from there",
-  "Shoot-outs on wheels with a crew of four, real town houses, mirrored glass, higher mountains, potholes and ruts in the sand",
-  "Smoother streets, stronger bodies, lamps on every road, separate volume for every kind of sound, and your car keeps its dents"
+  "Much smoother: the game now holds an even frame rate and adapts to your phone by itself",
+  "People, traffic and streets need far less work, and new streets no longer make the picture jump"
  ]
 }
