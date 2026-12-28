@@ -1,13 +1,14 @@
 {
- "update": 15,
+ "update": 18,
  "base": 2,
- "size": 41125234,
- "sha256": "fe79aead8e8efd6941649045fae485717d45fe726f535ce8cc6d23c9c653987c",
- "url": "content-15.pck",
- "title": "Fire Mummy",
+ "size": 76162706,
+ "sha256": "2e7357d48d0461298ea58b2db92fcfd4fab1a965c609d76f91a75c22c4b18b29",
+ "url": "content-18.pck",
+ "title": "From Rags to Riches",
  "notes": [
-  "New playable character: the FIRE MUMMY. Choose him under CHARACTER, right after Ghost",
-  "Burning linen, glowing eyes, living flames, his own way of walking, and footprints that burn",
-  "Two new buttons: throw a fireball, or strike a ring of fire out of the ground. His punches set people alight, water puts him out"
+  "A town on real hills: streets that climb and fall, cobbled lanes, stairs, archways, and 15 small squares, markets and gardens",
+  "Meet ADAM, the main character. He starts in rags with torn trousers; earn money and dress him",
+  "New clothing stores, STITCH & SON: 20 outfits from streetwear to business suits, mafia pinstripes and a black tuxedo",
+  "Your outfits stay with you: change them at home or on the character page"
  ]
 }
