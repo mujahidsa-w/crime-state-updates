@@ -1,12 +1,13 @@
 {
- "update": 9,
+ "update": 12,
  "base": 2,
- "size": 897522,
- "sha256": "bfd10dbd0146e2c6de3a2fe77fc3aafb711ac6712654720692e2bdb11cb15756",
- "url": "content-9.pck",
- "title": "Smooth Streets",
+ "size": 26168338,
+ "sha256": "a3035e2fd799715e011a8fd2facf6ececbecff4bda26f74d719e908c8a7d370e",
+ "url": "content-12.pck",
+ "title": "Solid City",
  "notes": [
-  "Much smoother: the game now holds an even frame rate and adapts to your phone by itself",
-  "People, traffic and streets need far less work, and new streets no longer make the picture jump"
+  "Real recorded gunshots for every weapon, with their own reloads and an echo between the houses",
+  "Trees, lamps, signs, stones and furniture are solid now for people and cars, and whoever gets stuck is put on safe ground",
+  "Houses are closed on all sides, and streets and beaches have real street lamps, signals, hydrants, bins, cafes, parasols and loungers"
  ]
 }
