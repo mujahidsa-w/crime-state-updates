@@ -1,14 +1,15 @@
 {
- "update": 19,
+ "update": 22,
  "base": 3,
- "size": 76145554,
- "sha256": "8aac960c9ad27a5d935371734a1baefb0dc9be26dacd08003380a2f98f96fa4e",
- "url": "content-19.pck",
- "title": "From Rags to Riches",
+ "size": 76192946,
+ "sha256": "279e6a02e82f021ef76212d80a4c6c96b9366dfc97338757e15752c615173d7b",
+ "url": "content-22.pck",
+ "title": "Weight",
  "notes": [
-  "A town on real hills: streets that climb and fall, cobbled lanes, stairs, archways, and 15 small squares, markets and gardens",
-  "Meet ADAM, the main character. He starts in rags with torn trousers; earn money and dress him",
-  "New clothing stores, STITCH & SON: 20 outfits from streetwear to business suits, mafia pinstripes and a black tuxedo",
-  "Your outfits stay with you: change them at home or on the character page"
+  "New camera: close over the shoulder, with real weight. It gives way when you set off, dips when you land, swings round behind you and stays out of walls",
+  "New movement: you build up speed, run in curves, plant a foot to turn back and need room to stop",
+  "Standing, walking, jogging and running blend into one another, feet stay where they are put and follow kerbs, slopes and stairs",
+  "Leap out of a run, stumble against walls, look about while waiting, slow down uphill",
+  "New slider in the settings: camera movement"
  ]
 }
