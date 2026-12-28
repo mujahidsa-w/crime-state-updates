@@ -1,13 +1,13 @@
 {
- "update": 11,
+ "update": 14,
  "base": 1,
- "size": 26605842,
- "sha256": "28b867fbdf0deaebac2ffc8ed4cbb1ea80496ac350389fa515dec9aed3c812f9",
- "url": "content-11.pck",
- "title": "Solid City",
+ "size": 41562770,
+ "sha256": "ad2c144c13795457381808a6eafed807d8477cb52ebbd184bc315937208dc06b",
+ "url": "content-14.pck",
+ "title": "Fire Mummy",
  "notes": [
-  "Real recorded gunshots for every weapon, with their own reloads and an echo between the houses",
-  "Trees, lamps, signs, stones and furniture are solid now for people and cars, and whoever gets stuck is put on safe ground",
-  "Houses are closed on all sides, and streets and beaches have real street lamps, signals, hydrants, bins, cafes, parasols and loungers"
+  "New playable character: the FIRE MUMMY. Choose him under CHARACTER, right after Ghost",
+  "Burning linen, glowing eyes, living flames, his own way of walking, and footprints that burn",
+  "Two new buttons: throw a fireball, or strike a ring of fire out of the ground. His punches set people alight, water puts him out"
  ]
 }
