@@ -1,15 +1,15 @@
 {
- "update": 45,
+ "update": 48,
  "base": 2,
- "size": 85046290,
- "sha256": "dcce3b208f69a3d198984eeb42b2826de468dae587e756aa0a5070681f8c7cb9",
- "url": "content-45.pck",
- "title": "After the Rain",
+ "size": 85315090,
+ "sha256": "bbbf5f8f7dd2fac10bd4b1acdb7d6cc5185b49b565870b7fb11c02f3d825d89c",
+ "url": "content-48.pck",
+ "title": "Within Earshot",
  "notes": [
-  "Rain looks like rain: street lamps, signals and tail lights are mirrored in the wet road, puddles show the sky, and tyres throw up spray",
-  "Shade is no longer black: walls and pavements out of the sun are lit by the sky",
-  "Cafes and hotels with tables outside have their shop windows back, and shops are lit inside by day",
-  "Dirt along the kerbs, patches and rain marks on house walls, softer shadows under tables, benches and swings",
-  "Includes Things with Weight, Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
+  "You hear the body move: clothes and rifle sling between the steps, soles that slide when he stops, and his breath when he is worn out, in time with his chest",
+  "Sound knows the place: walls dull what is behind them, rooms and halls echo by their size, and a far explosion is heard after it is seen",
+  "Engines, sirens and trains drop in pitch as they pass, and tyres hiss on a wet road",
+  "Doors have latches and hinges, leaves rustle when you walk through them, washing beats in the wind, trees drip after the rain",
+  "Includes After the Rain, Things with Weight, Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
