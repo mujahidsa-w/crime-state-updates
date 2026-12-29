@@ -1,15 +1,15 @@
 {
- "update": 20,
+ "update": 23,
  "base": 1,
- "size": 76535858,
- "sha256": "4f6031b71a38b959baa7ee555441edf9d92f34c609e991d750ef425201db47ee",
- "url": "content-20.pck",
- "title": "Weight",
+ "size": 77703282,
+ "sha256": "f1c77a7a0f3078bade04d1604143639f64e78194c46d03474b1dddc49f47e8cf",
+ "url": "content-23.pck",
+ "title": "Behind the Wheel",
  "notes": [
-  "New camera: close over the shoulder, with real weight. It gives way when you set off, dips when you land, swings round behind you and stays out of walls",
-  "New movement: you build up speed, run in curves, plant a foot to turn back and need room to stop",
-  "Standing, walking, jogging and running blend into one another, feet stay where they are put and follow kerbs, slopes and stairs",
-  "Leap out of a run, stumble against walls, look about while waiting, slow down uphill",
-  "New slider in the settings: camera movement"
+  "Cars with real weight: grip on four tyres, room to turn and room to stop, bodies that lean and dive, wheels that follow the road",
+  "Drift with the handbrake and catch the slide with the steering. Every car handles in its own way",
+  "New driving camera: hangs behind the car, falls back when you pull away and looks along the slide",
+  "From the pavement to the wheel and back in one smooth camera move; the brakes bite at once",
+  "Includes the update Weight: close camera and movement with momentum"
  ]
 }
