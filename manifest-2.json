@@ -1,15 +1,15 @@
 {
- "update": 36,
+ "update": 39,
  "base": 2,
- "size": 84961330,
- "sha256": "e1a76923ead868353625ef3ba5d170e49027c4604fdf5f6e12caccf896c96797",
- "url": "content-36.pck",
- "title": "Rush Hour",
+ "size": 85014546,
+ "sha256": "25638eeb3567ea441e6940ca8e3d1d7a6e3f48b3c7869cb6bc321410ae6bec16",
+ "url": "content-39.pck",
+ "title": "Flesh and Bone",
  "notes": [
-  "Drivers have sense now: they keep their distance, brake gently for a red light and need a moment to notice the green one",
-  "Indicators on every car, in the real lamp glass, and hazard lights after a crash",
-  "Leave a car in the road and they drive round it as soon as the other lane is free. Those who stand too close back up first",
-  "They pull over and slow down for sirens, and give way when turning left",
-  "When shots are fired they race away, or leave the car and run. Includes Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
+  "People fall like bodies now: thrown by what hits them, tumbling, sliding and coming to rest where they land. So do you: a car, a blast or a long fall knocks you down and you get up again",
+  "Movements run into each other without jumps, and a foot that stands too far away is set down again under the body",
+  "Hands go out before you run into a wall, arms swing with their own weight, chests breathe harder after a sprint, eyes move and blink",
+  "Your clothes hang loose: robes, trousers and hems trail behind and flutter when you run",
+  "The camera makes room for both of you in a fight, leads when you step aside and opens in a fall. Includes Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
