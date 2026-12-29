@@ -1,15 +1,15 @@
 {
- "update": 42,
+ "update": 45,
  "base": 2,
- "size": 85032658,
- "sha256": "d09fc79e30bb01a679f157595eebb2fecebe3edf69bb2cb33546f07942aa5a98",
- "url": "content-42.pck",
- "title": "Things with Weight",
+ "size": 85046290,
+ "sha256": "dcce3b208f69a3d198984eeb42b2826de468dae587e756aa0a5070681f8c7cb9",
+ "url": "content-45.pck",
+ "title": "After the Rain",
  "notes": [
-  "Doors hang on real hinges: they swing as hard as you push them, stop with a knock, fall shut and rattle when locked. A blast throws them open",
-  "Falling things behave like what they are made of: drums and bins roll, tyres bounce, bags stay where they drop, heavy ones raise dust",
-  "Washing and flags move in the wind, swings swing when you walk into them, low plants make room for you",
-  "Cars settle properly after a jump, give a little when you run into them, and need longer to stop on wet roads, without smoke or skid marks",
-  "Dust under your feet on sand and gravel. Includes Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
+  "Rain looks like rain: street lamps, signals and tail lights are mirrored in the wet road, puddles show the sky, and tyres throw up spray",
+  "Shade is no longer black: walls and pavements out of the sun are lit by the sky",
+  "Cafes and hotels with tables outside have their shop windows back, and shops are lit inside by day",
+  "Dirt along the kerbs, patches and rain marks on house walls, softer shadows under tables, benches and swings",
+  "Includes Things with Weight, Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
