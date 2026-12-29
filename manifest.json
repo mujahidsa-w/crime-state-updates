@@ -1,15 +1,15 @@
 {
- "update": 23,
+ "update": 26,
  "base": 1,
- "size": 77703282,
- "sha256": "f1c77a7a0f3078bade04d1604143639f64e78194c46d03474b1dddc49f47e8cf",
- "url": "content-23.pck",
- "title": "Behind the Wheel",
+ "size": 81913330,
+ "sha256": "44337e34ba0a50fb53af6800622ac613885597cd5b5af6d7e99928c757203f8f",
+ "url": "content-26.pck",
+ "title": "In the Right Light",
  "notes": [
-  "Cars with real weight: grip on four tyres, room to turn and room to stop, bodies that lean and dive, wheels that follow the road",
-  "Drift with the handbrake and catch the slide with the steering. Every car handles in its own way",
-  "New driving camera: hangs behind the car, falls back when you pull away and looks along the slide",
-  "From the pavement to the wheel and back in one smooth camera move; the brakes bite at once",
-  "Includes the update Weight: close camera and movement with momentum"
+  "New light: warm sun, soft fill light from the sky and film-like colours. Calm nights, no more garish paint",
+  "Cars, people, walls and lamp posts stand firmly on the ground with soft shading under them",
+  "Trees with real leaf colours and depth inside the crown. Better hedges, lawns, pavements and road markings",
+  "Lamp light follows the steep streets, cleaner desert, sky and horizon, nothing hovers on slopes any more",
+  "A tenth fewer triangles for the same picture. Includes Behind the Wheel and Weight"
  ]
 }
