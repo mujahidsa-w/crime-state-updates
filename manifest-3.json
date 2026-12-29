@@ -1,15 +1,15 @@
 {
- "update": 34,
+ "update": 37,
  "base": 3,
- "size": 84931090,
- "sha256": "7bae1cb40df6219f0999709ba9599e2c172227b2e5d9adef7f4eb866a8e48a68",
- "url": "content-34.pck",
- "title": "Light on Its Feet",
+ "size": 84944178,
+ "sha256": "c44f2331f0450d3bc350cdf5adce3a7812f234360a64f734df249f15c885944d",
+ "url": "content-37.pck",
+ "title": "Rush Hour",
  "notes": [
-  "Less to draw and a little less to compute: up to a fifth fewer triangles on a busy street, and the display on the screen costs half as much as before",
-  "The Concept GT, the red sports car, is built four times faster and draws with less than half the effort, and looks the same",
-  "The mini-map no longer recalculates every shop and mountain road on the island in every frame",
-  "People turn round with real steps instead of spinning on the spot",
-  "The market has proper fruit: oranges, apples, lemons, aubergines and tomatoes. Includes The Living City, In the Right Light, Behind the Wheel and Weight"
+  "Drivers have sense now: they keep their distance, brake gently for a red light and need a moment to notice the green one",
+  "Indicators on every car, in the real lamp glass, and hazard lights after a crash",
+  "Leave a car in the road and they drive round it as soon as the other lane is free. Those who stand too close back up first",
+  "They pull over and slow down for sirens, and give way when turning left",
+  "When shots are fired they race away, or leave the car and run. Includes Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
