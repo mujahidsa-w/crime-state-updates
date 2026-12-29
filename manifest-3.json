@@ -1,14 +1,15 @@
 {
- "update": 55,
+ "update": 58,
  "base": 3,
- "size": 1635506,
- "sha256": "8ff9029e0403e6159e015cf4c3d3b7dbbeed50ad6568eddbde1a404bd074c68f",
- "url": "content-55.pck",
- "title": "Real Bodies",
+ "size": 1706546,
+ "sha256": "0cfce38ebdf697ba88e3255fb1db5c71b35423c68b73cd42e93a03f1397e4d07",
+ "url": "content-58.pck",
+ "title": "Impact",
  "notes": [
-  "People have bodies now: nobody walks through you, through each other, or through walls, cars and street furniture",
-  "Pedestrians look ahead, pass on the right, wait for each other, go round what stands in their way and turn back at a dead end",
-  "Clerks, guards and officers step aside when you want to get past, and officers no longer hem you in",
-  "A pedestrian who fights back stops when the police arrive"
+  "Cars and people now react to each other by speed: a nudge at walking pace, a stagger, a fall, over the bonnet at speed",
+  "People are no concrete walls any more: the car keeps most of its speed, dips on its springs and gets a dent",
+  "Whoever was only knocked over gets up again, and the same goes for you when a car hits you",
+  "New sounds: a body against the panel, a hand on the bonnet, rolling over it",
+  "The camera nudges with the impact instead of jumping"
  ]
 }
