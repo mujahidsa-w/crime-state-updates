@@ -1,15 +1,15 @@
 {
- "update": 27,
+ "update": 30,
  "base": 2,
- "size": 81589298,
- "sha256": "f826cc8f3ccacba08254d7fc82173d63b83ea41de2f93cbab4406d56daee8d28",
- "url": "content-27.pck",
- "title": "In the Right Light",
+ "size": 82131378,
+ "sha256": "94d20ea97ae8b5c307ddd862a7ef4fe021fddbfc2b1526b18bd7f07b534f3069",
+ "url": "content-30.pck",
+ "title": "The Living City",
  "notes": [
-  "New light: warm sun, soft fill light from the sky and film-like colours. Calm nights, no more garish paint",
-  "Cars, people, walls and lamp posts stand firmly on the ground with soft shading under them",
-  "Trees with real leaf colours and depth inside the crown. Better hedges, lawns, pavements and road markings",
-  "Lamp light follows the steep streets, cleaner desert, sky and horizon, nothing hovers on slopes any more",
-  "A tenth fewer triangles for the same picture. Includes Behind the Wheel and Weight"
+  "Street furniture gives way: lamp posts, hydrants, signs, benches, tables and bins fall over with real weight, and a broken hydrant shoots up a column of water",
+  "People walk in soft curves, step aside for you and each other, jump away from your car, stop for a chat, sit down on benches and open umbrellas when it rains",
+  "They look at you when you come close, run or carry a gun",
+  "Sounds of the place: birds in the trees by day, rustling leaves, fountains, dogs and horns in the distance, crows over the desert, splashing steps on wet streets",
+  "Lawns, playgrounds and garden paths sound and grip like what they are. Runs as fast as before. Includes In the Right Light, Behind the Wheel and Weight"
  ]
 }
