@@ -1,15 +1,15 @@
 {
- "update": 38,
+ "update": 41,
  "base": 1,
- "size": 85313554,
- "sha256": "b176590552ec3bcd2323b2302388aeffe592974097232a5bb2042dc65f0e2ee9",
- "url": "content-38.pck",
- "title": "Flesh and Bone",
+ "size": 85331666,
+ "sha256": "636df9800ade98d986ff83a1042da5b95072d912f549f163d71b804ff6ec79c3",
+ "url": "content-41.pck",
+ "title": "Things with Weight",
  "notes": [
-  "People fall like bodies now: thrown by what hits them, tumbling, sliding and coming to rest where they land. So do you: a car, a blast or a long fall knocks you down and you get up again",
-  "Movements run into each other without jumps, and a foot that stands too far away is set down again under the body",
-  "Hands go out before you run into a wall, arms swing with their own weight, chests breathe harder after a sprint, eyes move and blink",
-  "Your clothes hang loose: robes, trousers and hems trail behind and flutter when you run",
-  "The camera makes room for both of you in a fight, leads when you step aside and opens in a fall. Includes Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
+  "Doors hang on real hinges: they swing as hard as you push them, stop with a knock, fall shut and rattle when locked. A blast throws them open",
+  "Falling things behave like what they are made of: drums and bins roll, tyres bounce, bags stay where they drop, heavy ones raise dust",
+  "Washing and flags move in the wind, swings swing when you walk into them, low plants make room for you",
+  "Cars settle properly after a jump, give a little when you run into them, and need longer to stop on wet roads, without smoke or skid marks",
+  "Dust under your feet on sand and gravel. Includes Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
