@@ -1,15 +1,13 @@
 {
- "update": 47,
+ "update": 50,
  "base": 1,
- "size": 85598834,
- "sha256": "e4e05ec0a84fbf4908d72c02ae60111d1feda03dd810994f3ba635258f97502a",
- "url": "content-47.pck",
- "title": "Within Earshot",
+ "size": 1876562,
+ "sha256": "28a58b58258fd9ffee36f1a2f5f040b78754ad9dd9f994b9c38a4014a34faf07",
+ "url": "content-50.pck",
+ "title": "Free to Go",
  "notes": [
-  "You hear the body move: clothes and rifle sling between the steps, soles that slide when he stops, and his breath when he is worn out, in time with his chest",
-  "Sound knows the place: walls dull what is behind them, rooms and halls echo by their size, and a far explosion is heard after it is seen",
-  "Engines, sirens and trains drop in pitch as they pass, and tyres hiss on a wet road",
-  "Doors have latches and hinges, leaves rustle when you walk through them, washing beats in the wind, trees drip after the rain",
-  "Includes After the Rain, Things with Weight, Flesh and Bone, Rush Hour, Light on Its Feet, The Living City, In the Right Light, Behind the Wheel and Weight"
+  "The police no longer arrest you for being near them: the GET AWAY countdown is gone, on foot and in the car",
+  "You keep control of your character the whole time; giving yourself up is only possible at the counter of the police station",
+  "Small download: from now on updates only bring what is new"
  ]
 }
