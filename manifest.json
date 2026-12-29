@@ -1,14 +1,13 @@
 {
- "update": 71,
+ "update": 74,
  "base": 1,
- "size": 2007634,
- "sha256": "2cdaad18bce03029ca94cdcd03a94e1d594322ef6fb14932150d051e7bba7164",
- "url": "content-71.pck",
- "title": "Sure-Footed",
+ "size": 2822642,
+ "sha256": "9c44d19c66f03f468600db601fbc5656da9837cff1e038e9a31ba5c759196cf4",
+ "url": "content-74.pck",
+ "title": "OutState",
  "notes": [
-  "People's feet stay where they stand: no more skating in bends and when they turn round",
-  "On hills the feet of the people around you follow the slope",
-  "Officers walk that way too",
-  "Loading tips say how the police behave now"
+  "The game has a new name: OutState",
+  "New logo: the city at sundown inside the name",
+  "Opening, title, lobby, loading screens and credits carry the new name"
  ]
 }
