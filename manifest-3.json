@@ -1,15 +1,15 @@
 {
- "update": 31,
+ "update": 34,
  "base": 3,
- "size": 82114226,
- "sha256": "93d0054fa3e4ebcae35c281ded28164e87459344a1b984f13c850a6e358990ca",
- "url": "content-31.pck",
- "title": "The Living City",
+ "size": 84931090,
+ "sha256": "7bae1cb40df6219f0999709ba9599e2c172227b2e5d9adef7f4eb866a8e48a68",
+ "url": "content-34.pck",
+ "title": "Light on Its Feet",
  "notes": [
-  "Street furniture gives way: lamp posts, hydrants, signs, benches, tables and bins fall over with real weight, and a broken hydrant shoots up a column of water",
-  "People walk in soft curves, step aside for you and each other, jump away from your car, stop for a chat, sit down on benches and open umbrellas when it rains",
-  "They look at you when you come close, run or carry a gun",
-  "Sounds of the place: birds in the trees by day, rustling leaves, fountains, dogs and horns in the distance, crows over the desert, splashing steps on wet streets",
-  "Lawns, playgrounds and garden paths sound and grip like what they are. Runs as fast as before. Includes In the Right Light, Behind the Wheel and Weight"
+  "Less to draw and a little less to compute: up to a fifth fewer triangles on a busy street, and the display on the screen costs half as much as before",
+  "The big saloon is built four times faster and draws with less than half the effort, and looks the same",
+  "The mini-map no longer recalculates every shop and mountain road on the island in every frame",
+  "People turn round with real steps instead of spinning on the spot",
+  "The market has proper fruit: oranges, apples, lemons, aubergines and tomatoes. Includes The Living City, In the Right Light, Behind the Wheel and Weight"
  ]
 }
