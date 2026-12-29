@@ -1,14 +1,14 @@
 {
- "update": 63,
+ "update": 66,
  "base": 2,
- "size": 1717362,
- "sha256": "1d231fbef6c74eb4e6fde0b09800107e4310ca63408d2c76439f7eef2608a11a",
- "url": "content-63.pck",
- "title": "Street Sense",
+ "size": 1740146,
+ "sha256": "ab6c12fb69fd2ba0de5d42634f04a804253503dcb3f715becf46d2102109771f",
+ "url": "content-66.pck",
+ "title": "Crash Feel",
  "notes": [
-  "People notice every car that comes at them, not only yours: they step aside, jump clear, or stop and let it pass",
-  "Traffic brakes for anybody on the road, and police cars no longer cut in ahead of you below four stars",
-  "Walkers slow down before they stand, look into shop windows, read messages, and open doors before going in",
-  "Sound the horn and whoever is in front of you moves over"
+  "In a crash the view carries on the way the car was going, dips, and is pulled back, and the driver is thrown into the belt",
+  "Every wheel that meets a kerbstone lifts, thumps and is felt",
+  "Traffic that stands on its brakes screeches and leaves marks",
+  "You step round people who lie on the ground instead of walking through them"
  ]
 }
