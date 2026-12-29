@@ -1,14 +1,14 @@
 {
- "update": 59,
+ "update": 62,
  "base": 1,
- "size": 1975666,
- "sha256": "1c5bbd300db9d31ddf14c0a539a017232de00544977f0217116157a9e4264af4",
- "url": "content-59.pck",
- "title": "Fair Police",
+ "size": 1980786,
+ "sha256": "b7cb17ada4a519388fe646c40783292ce6b3a53f5d3f4bd641bb028de1433bf2",
+ "url": "content-62.pck",
+ "title": "Street Sense",
  "notes": [
-  "Officers stop two steps away and talk: stand still or walk calmly and after a while they let you go",
-  "Run and they follow, fight and they fight, but one at a time and never without end",
-  "Police cars no longer box you in below four stars, the way ahead stays open",
-  "When it is over they walk back to their car instead of vanishing"
+  "People notice every car that comes at them, not only yours: they step aside, jump clear, or stop and let it pass",
+  "Traffic brakes for anybody on the road, and police cars no longer cut in ahead of you below four stars",
+  "Walkers slow down before they stand, look into shop windows, read messages, and open doors before going in",
+  "Sound the horn and whoever is in front of you moves over"
  ]
 }
