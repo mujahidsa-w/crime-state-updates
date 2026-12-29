@@ -1,14 +1,14 @@
 {
- "update": 65,
+ "update": 68,
  "base": 1,
- "size": 2003570,
- "sha256": "8c3412944b7887b3d758996e04edbcf52b785038cd5b4352380dbe096723bf29",
- "url": "content-65.pck",
- "title": "Crash Feel",
+ "size": 2005554,
+ "sha256": "f1b898b01978befd4e84dc8f58c6bf8e0dccef9da07af6363b073b68c14bb86e",
+ "url": "content-68.pck",
+ "title": "Lose Them",
  "notes": [
-  "In a crash the view carries on the way the car was going, dips, and is pulled back, and the driver is thrown into the belt",
-  "Every wheel that meets a kerbstone lifts, thumps and is felt",
-  "Traffic that stands on its brakes screeches and leaves marks",
-  "You step round people who lie on the ground instead of walking through them"
+  "Police have to see you to know where you are: get out of their sight and they search the place where they saw you last",
+  "New patrols are sent there too, no longer straight to you; keep out of sight and the stars fall",
+  "A car that races through the streets is still reported wherever it goes",
+  "Police cars no longer vanish before your eyes"
  ]
 }
