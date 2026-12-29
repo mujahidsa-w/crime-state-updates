@@ -1,15 +1,14 @@
 {
- "update": 58,
+ "update": 61,
  "base": 3,
- "size": 1706546,
- "sha256": "0cfce38ebdf697ba88e3255fb1db5c71b35423c68b73cd42e93a03f1397e4d07",
- "url": "content-58.pck",
- "title": "Impact",
+ "size": 1712242,
+ "sha256": "2f862e8ab22fae7f92ab0e7c3a77d1d0cc838f3b622c1b6dc1b6ccc0d238d446",
+ "url": "content-61.pck",
+ "title": "Fair Police",
  "notes": [
-  "Cars and people now react to each other by speed: a nudge at walking pace, a stagger, a fall, over the bonnet at speed",
-  "People are no concrete walls any more: the car keeps most of its speed, dips on its springs and gets a dent",
-  "Whoever was only knocked over gets up again, and the same goes for you when a car hits you",
-  "New sounds: a body against the panel, a hand on the bonnet, rolling over it",
-  "The camera nudges with the impact instead of jumping"
+  "Officers stop two steps away and talk: stand still or walk calmly and after a while they let you go",
+  "Run and they follow, fight and they fight, but one at a time and never without end",
+  "Police cars no longer box you in below four stars, the way ahead stays open",
+  "When it is over they walk back to their car instead of vanishing"
  ]
 }
