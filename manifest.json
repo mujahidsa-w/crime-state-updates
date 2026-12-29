@@ -1,13 +1,14 @@
 {
- "update": 50,
+ "update": 53,
  "base": 1,
- "size": 1876562,
- "sha256": "28a58b58258fd9ffee36f1a2f5f040b78754ad9dd9f994b9c38a4014a34faf07",
- "url": "content-50.pck",
- "title": "Free to Go",
+ "size": 1898898,
+ "sha256": "b9600493f32fb454fae983f5451f0053d898401b076094ea06613f537fb398c8",
+ "url": "content-53.pck",
+ "title": "Real Bodies",
  "notes": [
-  "The police no longer arrest you for being near them: the GET AWAY countdown is gone, on foot and in the car",
-  "You keep control of your character the whole time; giving yourself up is only possible at the counter of the police station",
-  "Small download: from now on updates only bring what is new"
+  "People have bodies now: nobody walks through you, through each other, or through walls, cars and street furniture",
+  "Pedestrians look ahead, pass on the right, wait for each other, go round what stands in their way and turn back at a dead end",
+  "Clerks, guards and officers step aside when you want to get past, and officers no longer hem you in",
+  "A pedestrian who fights back stops when the police arrive"
  ]
 }
