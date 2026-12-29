@@ -1,14 +1,14 @@
 {
- "update": 70,
+ "update": 73,
  "base": 3,
- "size": 1742130,
- "sha256": "64e98f73f6f1ee109a9b022dd7d23a669587f2f84c785b4ba1e80fec2e7e7678",
- "url": "content-70.pck",
- "title": "Lose Them",
+ "size": 1744210,
+ "sha256": "d9b2c50975159ab9e90187aa827e4f463cd74b157d5d5d999326734706c2e51e",
+ "url": "content-73.pck",
+ "title": "Sure-Footed",
  "notes": [
-  "Police have to see you to know where you are: get out of their sight and they search the place where they saw you last",
-  "New patrols are sent there too, no longer straight to you; keep out of sight and the stars fall",
-  "A car that races through the streets is still reported wherever it goes",
-  "Police cars no longer vanish before your eyes"
+  "People's feet stay where they stand: no more skating in bends and when they turn round",
+  "On hills the feet of the people around you follow the slope",
+  "Officers walk that way too",
+  "Loading tips say how the police behave now"
  ]
 }
