@@ -1,14 +1,13 @@
 {
- "update": 84,
+ "update": 87,
  "base": 2,
- "size": 42158514,
- "sha256": "7135966aa84f7511c5c251f27c14e3f72dc33a952506cd086d09f2b701ef9b1d",
- "url": "content-84.pck",
- "title": "Steady hands",
+ "size": 44322450,
+ "sha256": "0f21a696bd34a57351f453c4d0c3ef0aea15c8a6e2e1010dd197774a3e925ba9",
+ "url": "content-87.pck",
+ "title": "Santa Marea",
  "notes": [
-  "The left hand stays where it holds the gun: it no longer slides up and down with every step",
-  "Shoulders and weapon stay calm while walking, running and aiming, for you, the police and the gangs",
-  "Country and desert roads lie free: no more sand or grass across the lanes",
-  "Explosions no longer flash a white bar across the road"
+  "A second city: Santa Marea on the south coast, with palm boulevards, a long beach, a pier with a big wheel, hotels, a downtown and villas in the hills",
+  "13 new shops, three new villas and new gangs there; two roads lead to it from Outstate",
+  "New names and places on the map"
  ]
 }
