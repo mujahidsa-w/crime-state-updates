@@ -1,15 +1,13 @@
 {
- "update": 94,
+ "update": 97,
  "base": 3,
- "size": 44344178,
- "sha256": "49b4650913419a1c34ef481d33bd3f1833ac69cf4cca3dbf1b78b6f29d65f8f1",
- "url": "content-94.pck",
- "title": "A new look",
+ "size": 70214290,
+ "sha256": "9f8f4c037675fdaeb8f4f22b9322916f2fc4b60b2f8faaf79948d3ab4aede158",
+ "url": "content-97.pck",
+ "title": "Real streets",
  "notes": [
-  "The picture has been rebuilt: real shade in corners, under cars and trees; windows and glass towers mirror the sky and the street",
-  "Nights are alive: lit windows and shops, and warm lamp light on the houses",
-  "New surfaces: plaster and concrete with marks of rain, bark on palms, natural sand - and the fine stripes on walls and beaches are gone",
-  "Stronger sun, deeper shadows, light haze in the distance",
-  "If a phone cannot keep up, the new shading switches itself off before anything else, so that the game stays smooth"
+  "You can look into the shops now: lit rooms with depth, shelves and goods in the window, and at night they light up the street",
+  "Roads use a real scanned asphalt in 4K; pavements and walls have scanned surfaces with fine relief",
+  "Car paint has a clear lacquer that mirrors the sky and the roofs of the street"
  ]
 }
