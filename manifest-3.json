@@ -1,13 +1,15 @@
 {
- "update": 91,
+ "update": 94,
  "base": 3,
- "size": 44335698,
- "sha256": "77c3c2e44b5f6b00be4a148c143de4ab5ab002daedbefd0c31413a5ea9759624",
- "url": "content-91.pck",
- "title": "Getting into cars",
+ "size": 44344178,
+ "sha256": "49b4650913419a1c34ef481d33bd3f1833ac69cf4cca3dbf1b78b6f29d65f8f1",
+ "url": "content-94.pck",
+ "title": "A new look",
  "notes": [
-  "Getting into a car looks real now: the body bends down at the hips, the head passes under the edge of the roof, and then sits down smoothly in the seat - it no longer goes through the roof",
-  "The hand holds the door while it opens and closes, and the feet follow one after the other into the car",
-  "The camera moves gently to the driver's side while you get in, and is free as soon as you turn it"
+  "The picture has been rebuilt: real shade in corners, under cars and trees; windows and glass towers mirror the sky and the street",
+  "Nights are alive: lit windows and shops, and warm lamp light on the houses",
+  "New surfaces: plaster and concrete with marks of rain, bark on palms, natural sand - and the fine stripes on walls and beaches are gone",
+  "Stronger sun, deeper shadows, light haze in the distance",
+  "If a phone cannot keep up, the new shading switches itself off before anything else, so that the game stays smooth"
  ]
 }
