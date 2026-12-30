@@ -1,13 +1,14 @@
 {
- "update": 95,
+ "update": 98,
  "base": 1,
- "size": 70475122,
- "sha256": "ee894ac59a29611e081bea1eec85a616d07c102beac739a9f8c99a4e50808fc4",
- "url": "content-95.pck",
- "title": "Real streets",
+ "size": 81205714,
+ "sha256": "211591a0218454ee3daade4c99970b640f691e9e6b5818a8977076599ab3f44f",
+ "url": "content-98.pck",
+ "title": "The sea",
  "notes": [
-  "You can look into the shops now: lit rooms with depth, shelves and goods in the window, and at night they light up the street",
-  "Roads use a real scanned asphalt in 4K; pavements and walls have scanned surfaces with fine relief",
-  "Car paint has a clear lacquer that mirrors the sky and the roofs of the street"
+  "A completely new ocean: real moving waves that break on the beach, white surf, turquoise shallows, deep blue further out and the sun's path on the water",
+  "Beaches with real sand, wet edges that mirror the sky, and footprints that the next wave washes away",
+  "Under water: clear views, light dancing on the sand, the surface seen from below",
+  "New boats: yachts, sailing boats and motor boats in the marina and at anchor off the beach"
  ]
 }
