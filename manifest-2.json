@@ -1,13 +1,18 @@
 {
- "update": 75,
+ "update": 78,
  "base": 2,
- "size": 2559250,
- "sha256": "67543c76658b26eea372c07ebebc1c4992bc9c7c5a9f4caf4a63b023a1a2b73d",
- "url": "content-75.pck",
- "title": "OutState",
+ "size": 23501394,
+ "sha256": "9cae42321301f0224034459761e7a956bbbb302832856c31e90498eab1f995e3",
+ "url": "content-78.pck",
+ "title": "A new world",
  "notes": [
-  "The game has a new name: OutState",
-  "New logo: the city at sundown inside the name",
-  "Opening, title, lobby, loading screens and credits carry the new name"
+  "The old map is gone. A new state of six by six kilometres takes its place, shaped after real mountains, canyons and dunes",
+  "A big city after the pattern of New York: Finance District, Midtown, Theatre District, Chinatown, brownstones, lofts, central park and a second borough across the river",
+  "Snow mountains with pass roads, tunnels, a mountain village and a summit you can drive up to",
+  "Farmland, villages, forests, a red desert with dunes and a ghost town",
+  "Seafront with beach, pier and marina, a port, a mall, a stadium, a power plant, a prison and a fort whose guards do not like visitors",
+  "One road net: highway, bridges, mountain roads and streets, with traffic, signs and GPS on all of them",
+  "Shops behind the signs can be entered, homes and missions moved to their new places. Your money, guns, cars and progress stay",
+  "Cars no longer tip over at the ends of bridges, and a rare crash while loading streets is fixed"
  ]
 }
