@@ -1,15 +1,14 @@
 {
- "update": 81,
+ "update": 84,
  "base": 2,
- "size": 36832658,
- "sha256": "3b8a304097416e0f4306430d2ec58f07453210e8526c2e9d02140e6bdb93f304",
- "url": "content-81.pck",
- "title": "A more real world",
+ "size": 42158514,
+ "sha256": "7135966aa84f7511c5c251f27c14e3f72dc33a952506cd086d09f2b701ef9b1d",
+ "url": "content-84.pck",
+ "title": "Steady hands",
  "notes": [
-  "Boulders, cliffs, desert trees and dead wood from real 3D scans, solid to touch",
-  "City walls of photographed brick; canyon rock, desert floor and snow from real photos",
-  "A tall ship at the marina, army stores at Fort Halloway, a camp fire, power lines along the country roads",
-  "Crashes no longer make the game stutter: pushing another car costs a fifth of what it did",
-  "The driver turns round and takes another street when the way is blocked in a chase"
+  "The left hand stays where it holds the gun: it no longer slides up and down with every step",
+  "Shoulders and weapon stay calm while walking, running and aiming, for you, the police and the gangs",
+  "Country and desert roads lie free: no more sand or grass across the lanes",
+  "Explosions no longer flash a white bar across the road"
  ]
 }
