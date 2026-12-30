@@ -1,13 +1,13 @@
 {
- "update": 86,
+ "update": 89,
  "base": 1,
- "size": 44583250,
- "sha256": "5d056a0fbb7d293d0f3dd8190a1073ae8d0d7bb8ff123cf8b2ec7f77664108aa",
- "url": "content-86.pck",
- "title": "Santa Marea",
+ "size": 44596498,
+ "sha256": "6be949bbb016282fea82c875eca908ef55f1b0351c7c795e2af14f9688ec3f14",
+ "url": "content-89.pck",
+ "title": "Getting into cars",
  "notes": [
-  "A second city: Santa Marea on the south coast, with palm boulevards, a long beach, a pier with a big wheel, hotels, a downtown and villas in the hills",
-  "13 new shops, three new villas and new gangs there; two roads lead to it from Outstate",
-  "New names and places on the map"
+  "Getting into a car looks real now: the body bends down at the hips, the head passes under the edge of the roof, and then sits down smoothly in the seat - it no longer goes through the roof",
+  "The hand holds the door while it opens and closes, and the feet follow one after the other into the car",
+  "The camera moves gently to the driver's side while you get in, and is free as soon as you turn it"
  ]
 }
