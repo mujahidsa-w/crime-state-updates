@@ -1,18 +1,15 @@
 {
- "update": 79,
+ "update": 82,
  "base": 3,
- "size": 23501394,
- "sha256": "4f05be2d615dbc915431dea4e5b1fd311a9ededff6ec001598baa6c1a980b34c",
- "url": "content-79.pck",
- "title": "A new world",
+ "size": 36832658,
+ "sha256": "5c21f89f0ebdb3e3246e22e1c69d806ef396b738ca7287c43fc1802a9a866c51",
+ "url": "content-82.pck",
+ "title": "A more real world",
  "notes": [
-  "The old map is gone. A new state of six by six kilometres takes its place, shaped after real mountains, canyons and dunes",
-  "A big city after the pattern of New York: Finance District, Midtown, Theatre District, Chinatown, brownstones, lofts, central park and a second borough across the river",
-  "Snow mountains with pass roads, tunnels, a mountain village and a summit you can drive up to",
-  "Farmland, villages, forests, a red desert with dunes and a ghost town",
-  "Seafront with beach, pier and marina, a port, a mall, a stadium, a power plant, a prison and a fort whose guards do not like visitors",
-  "One road net: highway, bridges, mountain roads and streets, with traffic, signs and GPS on all of them",
-  "Shops behind the signs can be entered, homes and missions moved to their new places. Your money, guns, cars and progress stay",
-  "Cars no longer tip over at the ends of bridges, and a rare crash while loading streets is fixed"
+  "Boulders, cliffs, desert trees and dead wood from real 3D scans, solid to touch",
+  "City walls of photographed brick; canyon rock, desert floor and snow from real photos",
+  "A tall ship at the marina, army stores at Fort Halloway, a camp fire, power lines along the country roads",
+  "Crashes no longer make the game stutter: pushing another car costs a fifth of what it did",
+  "The driver turns round and takes another street when the way is blocked in a chase"
  ]
 }
