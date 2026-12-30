@@ -1,13 +1,12 @@
 {
- "update": 106,
+ "update": 109,
  "base": 3,
- "size": 85827730,
- "sha256": "e47ad114afe24b0f41c17b67d1e17abaecd8fd46c2cf5b5f32e0a002fabc56a1",
- "url": "content-106.pck",
- "title": "Shops to look into",
+ "size": 97031676,
+ "sha256": "428654797c30e0825f5db134cd8de27f42153401fe5bc8b11f2cf504b7d6dccd",
+ "url": "content-109.pck",
+ "title": "Mirror glass",
  "notes": [
-  "Shop windows show the real room behind them, matching the sign: gym, restaurant, barber, arcade, clothes and seven more",
-  "Lakes in the parks with real water",
-  "Palm trunks with proper bark"
+  "Every window, glass tower, shop front, door and car window mirrors the real city around you: houses, streets, cars, trees, clouds and sun",
+  "New office and glass facades, near and far"
  ]
 }
